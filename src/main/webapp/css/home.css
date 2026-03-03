@@ -1,0 +1,261 @@
+/* ------------------------------
+   GLOBAL RESET
+--------------------------------*/
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #f5f7f9;
+  color: #333;
+  margin: 0;
+}
+
+/* ------------------------------
+   PROMO BANNER
+--------------------------------*/
+.promo-banner {
+    background: #f4781e;
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.2rem;
+    text-align: center;
+    padding: 20px 0;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 1300px;
+    margin: 20px auto;
+    animation: pulse 2s infinite;
+}
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+}
+
+/* ------------------------------
+   MAIN ROW
+--------------------------------*/
+.main-row {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  justify-content: center;
+  gap: 20px;
+  padding: 32px 20px;
+}
+
+/* LEFT CONTENT WRAPPER */
+.left-content {
+  flex: 3;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  min-width: 300px;
+}
+
+/* ------------------------------
+   RECIPE HEADER
+--------------------------------*/
+.recipe-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.recipe-header img {
+  width: 100%;
+  max-width: 450px;
+  height: 350px;
+  border-radius: 18px;
+  object-fit: cover;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Fade Animation */
+#recipeImage {
+    transition: opacity 1s ease-in-out;
+}
+#recipeImage.fade-out {
+    opacity: 0;
+}
+
+/* ------------------------------
+   HEADER INFO
+--------------------------------*/
+.header-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.title {
+  font-size: 2em;
+  font-weight: 700;
+  color: #222;
+}
+
+.badges-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* BADGES */
+.badge {
+  background: #22c760;
+  color: #fff;
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-size: 1em;
+  font-weight: 600;
+}
+
+.badge-gray { background: #6c757d; }
+.badge-orange { background: #f4781e; }
+
+/* Author */
+.author {
+  color: #222;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* Follow */
+.follow-btn {
+  background: #22c760;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 14px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.follow-btn:hover { background: #1a9c4a; }
+
+/* ------------------------------
+   CTA BUTTON
+--------------------------------*/
+.cta-btn {
+    background: #22c760;
+    color: #fff;
+    border: none;
+    padding: 8px 20px;
+    font-size: 1em;
+    font-weight: bold;
+    border-radius: 8px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+.cta-btn:hover {
+    transform: scale(1.05);
+    background: #1a9c4a;
+}
+
+/* ------------------------------
+   DESCRIPTION & TAGS
+--------------------------------*/
+.desc-label { font-weight: 700; color: #252525; }
+.desc-content { color: #444; font-size: 0.97em; }
+.read-more { color: #22c760; cursor: pointer; font-weight: 500; }
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+.tags span {
+  background: #f2fff4;
+  color: #21a854;
+  border-radius: 5px;
+  padding: 3px 9px;
+  font-size: 0.88em;
+}
+
+/* ------------------------------
+   NUTRITION
+--------------------------------*/
+.nutrition-row {
+  margin: 12px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.nutrient {
+  color: #257d44;
+  background: #eef6ea;
+  border-radius: 6px;
+  padding: 4px 10px;
+}
+
+.nut-val { font-weight: bold; }
+
+/* ------------------------------
+   STEPS SECTION
+--------------------------------*/
+.step-section { margin-top: 28px; }
+.prep-title { font-weight: 700; font-size: 1.1em; }
+
+.prep-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.step {
+  background: #f1f7f2;
+  border-radius: 12px;
+  padding: 12px 8px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  flex: 1 1 150px;
+}
+.step img {
+  width: 100%;
+  max-width: 140px;
+  border-radius: 8px;
+}
+.step:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+/* ------------------------------
+   FOOTER
+--------------------------------*/
+footer {
+  margin-top: 40px;
+  background: #1b1e24;
+  color: #fff;
+  text-align: center;
+  padding: 20px 10px;
+}
+footer .socials a {
+  color: #fff;
+  margin: 0 8px;
+  text-decoration: none;
+}
+
+/* ------------------------------
+   RESPONSIVE
+--------------------------------*/
+@media screen and (max-width: 1200px) {
+  .main-row { flex-direction: column; }
+  .recipe-header { flex-direction: column; align-items: center; }
+}
+
+@media screen and (max-width: 768px) {
+  .title { font-size: 1.6em; }
+  .prep-steps { flex-direction: column; }
+  .badge, .badge-gray, .badge-orange { font-size: 0.85em; }
+}

@@ -1,0 +1,107 @@
+/* ==========================
+   FIXED NAVBAR (TOP)
+   ========================== */
+.hexa-navbar {
+    position: fixed !important;  
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(90deg,#1e3c72,#2a5298);
+    height: 60px;
+    z-index: 9999 !important;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+/* Bootstrap navbar override fix */
+.navbar {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    z-index: 9999 !important;
+}
+
+
+/* ==========================
+   BODY
+   ========================== */
+body {
+    margin: 0;
+    font-family: 'Inter', Arial, sans-serif;
+    background-color: #2c3843;
+}
+
+
+/* ==========================
+   SIDEBAR (LEFT FIXED)
+   ========================== */
+.sidebar {
+    position: fixed;
+    top: 60px;       /* navbar ke just niche */
+    left: 0;
+    width: 220px;
+    height: calc(100vh - 60px);
+    background: linear-gradient(180deg,#1e3c72,#2a5298);
+    padding-top: 20px;
+    overflow-y: auto;
+    color: #fff;
+    box-shadow: 2px 0 8px rgba(0,0,0,0.1);
+}
+
+.sidebar a {
+    display: block;
+    color: #fff;
+    padding: 12px 20px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.sidebar a:hover {
+    background-color: #0f2c5e;
+    color: #ffd700;
+    border-radius: 5px;
+}
+
+
+/* ==========================
+   MAIN CONTENT (RIGHT SIDE)
+   ========================== */
+.main-content {
+    margin-left: 220px; /* sidebar width */
+    margin-top: 80px;   /* navbar ke niche safe space */
+    padding: 20px;
+    color: white;
+}
+
+
+/* ==========================
+   CARD / TABLE / BOXES
+   ========================== */
+.admin-container {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 20px;
+    color: #000;
+}
+
+table.table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    color: #000;
+}
+
+table.table th,
+table.table td {
+    padding: 10px;
+    text-align: left;
+}
+
+table.table thead {
+    background-color: #1e3c72;
+    color: #fff;
+}

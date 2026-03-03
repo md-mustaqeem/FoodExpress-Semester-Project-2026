@@ -1,0 +1,364 @@
+/* ================================
+   BASE STYLES
+================================ */
+body {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    padding-top: 80px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 35px;
+    color: cyan;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* ================================
+   MENU GRID
+================================ */
+.menu-grid {
+    width: 95%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* ================================
+   MENU CARD
+================================ */
+.menu-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 18px;
+    padding: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: 0.3s ease;
+    will-change: transform;
+}
+
+.menu-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px #0009;
+}
+
+.menu-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.menu-title {
+    color: cyan;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.menu-desc {
+    color: #cfcfcf;
+    font-size: 13px;
+    min-height: 35px;
+    margin-bottom: 10px;
+}
+
+.rating-stars { color: gold; }
+.menu-qty { color: #9dc4ff; font-weight: 400; }
+.menu-price { color: #17c964; font-size: 15px; font-weight: bold; }
+
+/* ================================
+   ACTION BUTTONS
+================================ */
+
+.menu-actions {   
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap; 
+}
+
+/* Base button */
+.action-btn {
+    padding: 8px 16px;          /* responsive friendly */
+    font-size: 15px;
+    line-height: 1.2;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    border: none;
+    transition: all 0.2s ease;
+    white-space: nowrap; 
+    text-align: center;
+    min-width: 110px;          /* equal look */
+}
+
+/* Hover */
+.action-btn:hover {
+    transform: translateY(-2px) scale(1.05);
+    opacity: 0.95;
+}
+
+/* Colors */
+.rating-btn { background: #ffd700; color: #000; }
+.comment-btn { background: #00eaff; color: #000; }
+.order-btn { background: #17c964; color: #000; }
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    .menu-actions {
+        gap: 10px;
+        justify-content: center;
+    }
+
+    .action-btn {
+        flex: 1;               /* full width buttons */
+        font-size: 14px;
+        padding: 10px 14px;
+        min-width: unset;
+    }
+}
+
+
+/* ================================
+   POPUP OVERLAY
+================================ */
+.popup-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+/* ================================
+   POPUP BOX
+================================ */
+.popup-box {
+    width: 600px;
+    max-height: 90vh;
+    background: #1e293b;
+    color: white;
+    padding: 25px;
+    border-radius: 16px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Close button */
+.popup-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    font-size: 32px;
+    font-weight: bold;
+    cursor: pointer;
+    line-height: 1;
+    padding: 4px;
+    border-radius: 6px;
+    transition: 0.25s;
+}
+
+.popup-close:hover {
+    color: red;
+}
+
+/* ================================
+   COMMENTS SECTION
+================================ */
+.popup-old-comments {
+    flex-grow: 1;
+    max-height: 250px;
+    overflow-y: auto;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.popup-old-comments p {
+    margin: 8px 0;
+    padding: 14px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    border-left: 4px solid #00eaff;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.comment-user {
+    font-weight: bold;
+    color: cyan;
+}
+
+.comment-text {
+    color: white;
+    word-wrap: break-word;
+}
+
+/* Scrollbar */
+.popup-old-comments::-webkit-scrollbar {
+    width: 6px;
+}
+.popup-old-comments::-webkit-scrollbar-thumb {
+    background: cyan;
+    border-radius: 10px;
+}
+
+/* ================================
+   TEXTAREA & BUTTON
+================================ */
+.popup-box textarea {
+    height: 100px;
+    border-radius: 16px;
+    font-size: 16px;
+    padding: 10px;
+    margin-bottom: 14px;
+}
+
+.btn-glow {
+    background: linear-gradient(135deg, #00ff88, #00cc6a);
+    color: #000;
+    padding: 10px 24px;   /* height = 10px top/bottom, width = 24px left/right */
+    border: none;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 
+        0 0 8px rgba(0,255,136,0.7),
+        0 0 16px rgba(0,255,136,0.5);
+    transition: all 0.25s ease;
+    align-self: flex-start;
+}
+
+/* Hover effect */
+.btn-glow:hover {
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 
+        0 0 12px rgba(0,255,136,0.9),
+        0 0 24px rgba(0,255,136,0.7),
+        0 0 40px rgba(0,255,136,0.5);
+}
+
+/* Click effect */
+.btn-glow:active {
+    transform: scale(0.97);
+    box-shadow: 
+        0 0 6px rgba(0,255,136,0.6);
+}
+
+
+/* ================================
+   STAR RATING
+================================ */
+#stars {
+    font-size: 110px;
+    cursor: pointer;
+    user-select: none;
+    text-align: center;
+}
+
+.star {
+    display: inline-block;
+    color: white;
+    padding: 5px;
+    transition: 0.2s ease;
+}
+
+.star.selected {
+    color: rgb(243, 254, 35) !important;
+}
+
+/* ================================
+   FOOTER
+================================ */
+.footer-menu {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+.socials a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+.socials a:hover {
+    color: cyan;
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+@media (max-width: 1200px) {
+    .menu-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 992px) {
+    .menu-grid { grid-template-columns: repeat(2, 1fr); }
+    h2 { font-size: 28px; }
+}
+
+@media (max-width: 576px) {
+    body { padding-top: 70px; }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        width: 92%;
+    }
+
+    h2 { font-size: 24px; }
+
+    .menu-card img { height: 150px; }
+
+    .menu-actions {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .action-btn {
+        padding: 6px 14px;
+        font-size: 13px;
+        border-radius: 8px;
+    }
+
+    .popup-box {
+        width: 92%;
+        padding: 20px;
+    }
+
+    .popup-old-comments {
+        max-height: 200px;
+    }
+
+    #stars {
+        font-size: 70px;
+    }
+
+    .btn-glow {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+
+
+/* OUT OF STOCK */
+.out-stock-box {
+    width: 100%;
+    text-align: center;
+    color: #ffff00;
+    font-size: 42px;
+    font-weight: 900;
+    letter-spacing: 4px;
+    margin-top: 15px;
+}

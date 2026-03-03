@@ -1,0 +1,84 @@
+/* Body */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', Arial, sans-serif;
+    background-color: #f1f3f6;
+}
+
+/* Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 60px;
+    background: linear-gradient(90deg,#1e3c72,#2a5298);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+/* Sidebar */
+.sidebar {
+    position: fixed;
+    top: 60px; /* below navbar */
+    left: 0;
+    width: 220px;
+    height: calc(100vh - 60px); /* full height minus navbar */
+    background: linear-gradient(180deg,#1e3c72,#2a5298);
+    padding-top: 20px;
+    overflow-y: auto;
+    color: #fff;
+    box-shadow: 2px 0 8px rgba(0,0,0,0.1);
+}
+
+/* Sidebar links */
+.sidebar a {
+    display: block;
+    color: #fff;
+    padding: 12px 20px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.sidebar a:hover {
+    background-color: #0f2c5e;
+    color: #ffd700;
+    border-radius: 5px;
+}
+
+/* Main content */
+.main-content {
+    margin-left: 220px; /* width of sidebar */
+    margin-top: 60px;   /* height of navbar */
+    padding: 20px;
+}
+
+/* Admin Container */
+.admin-container {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 20px;
+}
+
+/* Table styling */
+table.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table.table th, table.table td {
+    padding: 10px;
+    text-align: left;
+}
+
+table.table thead {
+    background-color: #1e3c72;
+    color: #fff;
+}

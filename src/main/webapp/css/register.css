@@ -1,0 +1,150 @@
+.register-container {
+  max-width: 380px; /* increased width */
+  margin: 30px auto;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 2px 18px rgba(30, 200, 120, 0.16);
+  padding: 16px 15px 12px 15px;
+  animation: fadeInUp 0.7s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.register-title {
+  text-align: center;
+  font-size: 35px;
+  color: #16a34a;
+  margin-bottom: 8px;
+  font-weight: 800;
+}
+
+.register-container input[type="text"],
+.register-container input[type="email"],
+.register-container input[type="password"] {
+  width: 100%;
+  padding: 7px 10px;
+  margin: 5px 0;
+  border: 1px solid #b5f5cd;
+  border-radius: 7px;
+  background: #ecfff2;
+  font-size: 0.89rem;
+  box-shadow: 0 0.5px 2px #d4e5d752;
+  transition: border-color 0.17s;
+}
+
+.register-container input:focus {
+  border-color: #2fee86;
+  box-shadow: 0 0 4px #24dc7c60;
+  outline: none;
+}
+
+.register-btn {
+  width: 100%;
+  background: linear-gradient(90deg, #1edd6a 10%, #129c57 100%);
+  color: #fff;
+  border: none;
+  border-radius: 11px;
+  padding: 10px 0;
+  font-size: 0.91rem;
+  font-weight: 700;
+  margin: 10px 0 4px 0;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #34edaa2b;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.register-btn:hover {
+  background: linear-gradient(90deg, #32e080 0%, #129c57 100%);
+  box-shadow: 0 4px 10px #16a34a2f;
+}
+
+.register-success {
+  width: 100%;
+  text-align: center;
+  background: #e3fbe7;
+  color: #1b6435;
+  border-radius: 6px;
+  padding: 7px 5px;
+  margin-bottom: 9px;
+  font-size: 0.89rem;
+  border: 1px solid #b5f5cd;
+}
+
+.register-container .login-link {
+  text-align: center;
+  margin-top: 3px;
+  font-size: 0.83rem;
+}
+
+.register-container .login-link a {
+  color: #16a34a;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.register-container .login-link a:hover {
+  color: #0c9441;
+}
+
+/* Mobile responsive tweaks */
+@media (max-width: 540px) {
+  .register-container {
+    max-width: 95vw;
+    padding: 7px 6px 6px 6px;
+  }
+  .register-title {
+    font-size: 0.97rem;
+  }
+  .register-container input[type="text"],
+  .register-container input[type="email"],
+  .register-container input[type="password"] {
+    padding: 6px 7px;
+    font-size: 0.82rem;
+  }
+  .register-btn {
+    padding: 8px 0;
+    font-size: 0.87rem;
+  }
+}
+
+.register-container .login-link {
+  color: black; /* changed to black for visibility */
+  text-align: center;
+  margin-top: 3px;
+  font-size: 0.83rem;
+  font-size:18px;
+}
+
+.register-container .login-link a {
+  color: #16a34a; /* keep link color green for contrast */
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.register-container .login-link a:hover {
+  color: #0c9441;
+}
+
+
+
+
+
+
+
+
+
+
+
+
